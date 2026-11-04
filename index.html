@@ -315,16 +315,20 @@
           return diffB - diffA;
         }).appendTo($("#coming_confs"));
 
+        // Past events: most recent first (the checkbox, checked by default) or oldest
+        // first. Also applied once at load: it used to run only when the checkbox was
+        // clicked, so until then the list stayed in the order of the data file.
+        function sort_past_confs(most_recent_first) {
+          $("#past_confs .ConfItem").sort(function (a, b) {
+            return most_recent_first
+              ? $(a).attr('diff') - $(b).attr('diff')
+              : $(b).attr('diff') - $(a).attr('diff');
+          }).appendTo($("#past_confs"));
+        }
+        sort_past_confs($("#sort-order-checkbox input").is(":checked"));
+
         $("#sort-order-checkbox input").on("click", function() {
-          if ($("#sort-order-checkbox input").is(":checked")) {
-            $("#past_confs .ConfItem").sort(function (a, b) {
-              return $(a).attr('diff') - $(b).attr('diff');
-            }).appendTo($("#past_confs"));
-          } else {
-            $("#past_confs .ConfItem").sort(function (a, b) {
-              return $(b).attr('diff') - $(a).attr('diff');
-            }).appendTo($("#past_confs"));
-          }
+          sort_past_confs($(this).is(":checked"));
         });
 
         {% include handle_url_retrieval.js %}
