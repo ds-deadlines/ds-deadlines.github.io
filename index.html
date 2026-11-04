@@ -240,6 +240,7 @@
         $('#{{conf.id}} .{{sub}}-tag').html(sub2name["{{sub}}"].toLocaleLowerCase());
         {% endfor %}
         $('#{{conf.id}}').attr('data-continent', {% if conf.continent %}"{{conf.continent}}"{% else %}deriveContinent("{{conf.place}}"){% endif %});
+        $('#{{conf.id}}').attr('data-start', "{{conf.start}}");
         {% if conf.deadline == "TBA" %}
           $('#{{conf.id}} .timer').html("TBA");
           $('#{{conf.id}} .deadline-time').html("TBA");
@@ -296,8 +297,22 @@
         {% endfor %}
 
         // Sort coming_confs and past_confs
+        // Soonest deadline first. A conference whose deadline is still TBA has no
+        // 'diff' (it is only set for dated ones), so comparing it gave NaN, which
+        // sort() treats as "equal": the TBA ones ended up scattered between the dated
+        // ones and also broke the order of the dated ones around them. Keep them
+        // together at the end instead, the one whose event comes first on top.
         $("#coming_confs .ConfItem").sort(function (a, b) {
-          return $(b).attr('diff') - $(a).attr('diff');
+          var diffA = parseFloat($(a).attr('diff'));
+          var diffB = parseFloat($(b).attr('diff'));
+          var tbaA = isNaN(diffA);
+          var tbaB = isNaN(diffB);
+          if (tbaA && tbaB) {
+            return ($(a).attr('data-start') || '9999').localeCompare($(b).attr('data-start') || '9999');
+          }
+          if (tbaA) return 1;
+          if (tbaB) return -1;
+          return diffB - diffA;
         }).appendTo($("#coming_confs"));
 
         $("#sort-order-checkbox input").on("click", function() {
