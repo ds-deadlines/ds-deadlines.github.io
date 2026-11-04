@@ -1,15 +1,16 @@
 ---
 - title: SOSP
-  year: 2027
-  id: sosp27
+  year: 2026
+  id: sosp26
   full_name: ACM Symposium on Operating Systems Principles (SOSP) 
-  link: https://www.sosp.org/
-  deadline: 'TBA'
+  link: https://sigops.org/s/conferences/sosp/2026/
+  abstract_deadline: '2026-03-26 23:59:59'
+  deadline: '2026-04-01 23:59:59'
   timezone: Europe/Rome
-  place: Vancouver, BC, Canada
-  date: November 30-December 3, 2027
-  start: 2027-11-30
-  end: 2027-12-03
+  place: Prague, Czechia
+  date: September 29-October 2, 2026
+  start: 2026-09-29
+  end: 2026-10-02
   sub: [DS, SE]
   rank:
     - source: CORE
@@ -770,9 +771,9 @@
   deadline: '2026-12-07 23:59:59'
   timezone: Europe/Rome
   place: Atlanta, Georgia, USA
-  date: June 5-11, 2027
-  start: 2027-06-05
-  end: 2027-06-11
+  date: TBA
+  start: ''
+  end: ''
   sub: [DS]
   rank:
     - source: CORE
@@ -1312,16 +1313,17 @@
       edition: '2012'
       value: A2
 - title: ACM MobiCom
-  year: 2027
+  year: 2026
   full_name: ACM Annual International Conference on Mobile Computing and Networking 
-  id: mobicom27r2
-  link: https://www.sigmobile.org/mobicom/2027/
-  deadline: 'TBA'
+  id: mobicom26r2
+  link: https://www.sigmobile.org/mobicom/2026/
+  abstract_deadline: '2026-03-06 23:59:59'
+  deadline: '2026-03-13 23:59:59'
   timezone: Europe/Rome
-  place: TBA
-  date: October 18-22, 2027
-  start: 2027-10-18
-  end: 2027-10-22
+  place: Austin, Texas, USA
+  date: October 26-30, 2026
+  start: 2026-10-26
+  end: 2026-10-30
   sub: [DS]
   rank:
     - source: CORE
@@ -1764,9 +1766,9 @@
   deadline: '2026-12-04 23:59:59'
   timezone: Europe/Rome
   place: Rio de Janeiro, Brazil
-  date: December 6-9, 2027
-  start: 2027-12-06
-  end: 2027-12-09
+  date: TBA
+  start: ''
+  end: ''
   sub: [NET]
   rank:
     - source: CORE
@@ -1785,9 +1787,9 @@
   deadline: '2027-06-04 23:59:59'
   timezone: Europe/Rome
   place: Rio de Janeiro, Brazil
-  date: December 6-9, 2027
-  start: 2027-12-06
-  end: 2027-12-09
+  date: TBA
+  start: ''
+  end: ''
   sub: [NET]
   rank:
     - source: CORE
