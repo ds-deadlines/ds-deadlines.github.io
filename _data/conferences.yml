@@ -42,17 +42,16 @@
       edition: '2026'
       value: C
 - title: IEEE ACSOS 
-  year: 2026
+  year: 2027
   full_name: IEEE International Conference on Autonomic Computing and Self-Organizing Systems
-  id: acsos26
-  link: https://conf.researchr.org/home/acsos-2026
-  abstract_deadline: '2026-04-10 23:59:59'
-  deadline: '2026-04-17 23:59:59'
+  id: acsos27
+  link: https://2027.acsos.org/
+  deadline: 'TBA'
   timezone: Europe/Rome
-  place: Cesena, Italy
-  date: September 7-11, 2026
-  start: 2026-09-07
-  end: 2026-09-11
+  place: Bogotá, Colombia
+  date: September 27-October 1, 2027
+  start: 2027-09-27
+  end: 2027-10-01
   sub: [DS, SE, PER]
 - title: DISC 
   year: 2026
@@ -79,7 +78,7 @@
   full_name: International Symposium on the Modeling, Analysis, and Simulation of Computer and Telecommunication Systems
   id: mascots26
   link: http://mascots26.iitis.pl/
-  deadline: '2026-05-17 23:59:59'
+  deadline: '2026-06-05 23:59:59'
   timezone: Europe/Rome
   place: Genova, Italy
   date: October 20-22, 2026
@@ -190,7 +189,7 @@
   full_name: ACM International Conference on the Foundations of Software Engineering (FSE)
   id: fse27
   link: https://conf.researchr.org/home/fse-2027
-  deadline: '2026-10-02 23:59:59'
+  deadline: '2026-10-03 23:59:59'
   timezone: Europe/Rome
   place: Shenzhen, China
   date: July 12-16, 2027
@@ -212,8 +211,7 @@
   full_name: IEEE International Conference on Cloud Computing Technology and Science (CLOUDCOM)
   id: cloudcom26
   link: https://www.cloudcom2026.org/
-  abstract_deadline: '2026-06-15 23:59:59'
-  deadline: '2026-07-15 23:59:59'
+  deadline: '2026-08-15 23:59:59'
   timezone: Europe/Rome
   place: Paris, France
   date: October 27-29, 2026
@@ -232,7 +230,7 @@
   full_name: USENIX Conference on File and Storage Technologies
   id: fast27s
   link: https://www.usenix.org/conference/fast27
-  deadline: '2025-03-17 08:59:59'
+  deadline: '2026-03-17 23:59:59'
   timezone: Europe/Rome
   place: Renton, WA, USA
   date: February 23-25, 2027
@@ -255,7 +253,7 @@
   full_name: USENIX Conference on File and Storage Technologies
   id: fast27f
   link: https://www.usenix.org/conference/fast27
-  deadline: '2025-09-15 08:59:59'
+  deadline: '2026-09-15 23:59:59'
   timezone: Europe/Rome
   place: Renton, WA, USA
   date: February 23-25, 2027
@@ -393,7 +391,7 @@
   full_name: ACM/SIGAPP Symposium On Applied Computing
   id: sac27
   link: https://www.sigapp.org/sac/sac2027/
-  deadline: '2026-10-02 23:59:59'
+  deadline: '2026-10-16 23:59:59'
   timezone: Europe/Rome
   place: Gwangju, South Korea
   date: April 5-9, 2027
@@ -412,6 +410,7 @@
   full_name: ACM/IEEE International Conference on Software Engineering
   id: icse27
   link: https://conf.researchr.org/home/icse-2027
+  abstract_deadline: '2026-06-23 23:59:59'
   deadline: '2026-06-30 23:59:59'
   timezone: Europe/Rome
   place: Dublin, Ireland
@@ -433,14 +432,14 @@
   year: 2027
   full_name: European Conference on Computer Systems (EuroSys)
   id: eurosys27s
-  link: https://2026.eurosys.org/
+  link: https://2027.eurosys.org/
   abstract_deadline: '2026-05-07 23:59:59'
   deadline: '2026-05-14 23:59:59'
   timezone: Europe/Rome
   place: Rabat, Morocco
-  date: April 19-24, 2027
+  date: April 19-23, 2027
   start: 2027-04-19
-  end: 2027-04-24
+  end: 2027-04-23
   sub: [DS, SE]
   rank:
     - source: CORE
@@ -457,14 +456,14 @@
   year: 2027
   full_name: European Conference on Computer Systems (EuroSys)
   id: eurosys27f
-  link: https://2026.eurosys.org/
+  link: https://2027.eurosys.org/
   abstract_deadline: '2026-09-17 23:59:59'
   deadline: '2026-09-24 23:59:59'
   timezone: Europe/Rome
   place: Rabat, Morocco
-  date: April 19-24, 2027
+  date: April 19-23, 2027
   start: 2027-04-19
-  end: 2027-04-24
+  end: 2027-04-23
   sub: [DS, SE]
   rank:
     - source: CORE
@@ -637,7 +636,7 @@
   full_name: IEEE International Conference on Blockchain and Cryptocurrency
   id: icbc27
   link: https://icbc2027.ieee-icbc.org/
-  deadline: 'TBA'
+  deadline: '2026-12-03 23:59:59'
   timezone: Europe/Rome
   place: Toronto, Canada
   date: May 31-June 4, 2027
@@ -680,9 +679,9 @@
   deadline: '2026-07-31 23:59:59'
   timezone: Europe/Rome
   place: Honolulu, HI, USA
-  date: May 17-20, 2027
-  start: 2027-05-17
-  end: 2027-05-20
+  date: May 24-27, 2027
+  start: 2027-05-24
+  end: 2027-05-27
   sub: [NET]
   rank:
     - source: CORE
@@ -698,8 +697,9 @@
   year: 2027
   full_name: 39th International Conference on Advanced Information Systems Engineering (CAiSE'27)
   id: caise27
-  link: https://deal.us.es/caise27/
-  deadline: 'TBA'
+  link: https://caise2027seville.org/
+  abstract_deadline: '2026-11-04 23:59:59'
+  deadline: '2026-11-15 23:59:59'
   timezone: Europe/Rome
   place: Seville, Spain
   date: June 7-11, 2027
@@ -763,17 +763,17 @@
       edition: '2012'
       value: A1
 - title: ICS
-  year: 2026
+  year: 2027
   full_name: ACM International Conference on Supercomputing
-  id: ics25c1
-  link: https://dipsa-qub.github.io/ICS2026-webpage/
-  abstract_deadline: '2025-12-09 23:59:59'
-  deadline: '2025-12-16 23:59:59'
+  id: ics27
+  link: https://klab-ai3.github.io/ics2027/
+  abstract_deadline: '2026-12-01 23:59:59'
+  deadline: '2026-12-07 23:59:59'
   timezone: Europe/Rome
-  place: Belfast, Northern Ireland, United Kingdom
-  date: July 6-7, 2026
-  start: 2026-07-06
-  end: 2026-07-09
+  place: Atlanta, Georgia, USA
+  date: TBA
+  start: ''
+  end: ''
   sub: [DS]
   rank:
     - source: CORE
@@ -785,31 +785,6 @@
     - source: Qualis
       edition: '2012'
       value: A2
-  note: Cycle 1
-- title: ICS
-  year: 2026
-  full_name: ACM International Conference on Supercomputing
-  id: ics25c2
-  link: https://dipsa-qub.github.io/ICS2026-webpage/
-  abstract_deadline: '2026-02-02 23:59:59'
-  deadline: '2026-02-09 23:59:59'
-  timezone: Europe/Rome
-  place: Belfast, Northern Ireland, United Kingdom
-  date: July 6-7, 2026
-  start: 2026-07-06
-  end: 2026-07-09
-  sub: [DS]
-  rank:
-    - source: CORE
-      edition: ICORE2026
-      value: A
-    - source: CCF
-      edition: '2026'
-      value: B
-    - source: Qualis
-      edition: '2012'
-      value: A2
-  note: Cycle 2
 - title: SIGMOD/PODS
   year: 2027
   full_name: ACM SIGMOD/PODS International Conference on Management of Data
@@ -819,9 +794,9 @@
   deadline: '2026-01-17 23:59:59'
   timezone: Europe/Rome
   place: Huntington Beach, CA, USA
-  date: June 13-19, 2027
+  date: June 13-18, 2027
   start: 2027-06-13
-  end: 2027-06-19
+  end: 2027-06-18
   sub: [DB]
   rank:
     - source: CORE
@@ -843,9 +818,9 @@
   deadline: '2026-04-17 23:59:59'
   timezone: Europe/Rome
   place: Huntington Beach, CA, USA
-  date: June 13-19, 2027
+  date: June 13-18, 2027
   start: 2027-06-13
-  end: 2027-06-19
+  end: 2027-06-18
   sub: [DB]
   rank:
     - source: CORE
@@ -867,9 +842,9 @@
   deadline: '2026-07-17 23:59:59'
   timezone: Europe/Rome
   place: Huntington Beach, CA, USA
-  date: June 13-19, 2027
+  date: June 13-18, 2027
   start: 2027-06-13
-  end: 2027-06-19
+  end: 2027-06-18
   sub: [DB]
   rank:
     - source: CORE
@@ -891,9 +866,9 @@
   deadline: '2026-10-17 23:59:59'
   timezone: Europe/Rome
   place: Huntington Beach, CA, USA
-  date: June 13-19, 2027
+  date: June 13-18, 2027
   start: 2027-06-13
-  end: 2027-06-19
+  end: 2027-06-18
   sub: [DB]
   rank:
     - source: CORE
@@ -915,9 +890,9 @@
   deadline: '2026-05-30 23:59:59'
   timezone: Europe/Rome
   place: Huntington Beach, CA, USA
-  date: June 13-19, 2027
+  date: June 13-18, 2027
   start: 2027-06-13
-  end: 2027-06-19
+  end: 2027-06-18
   sub: [DB]
   rank:
     - source: CORE
@@ -939,9 +914,9 @@
   deadline: '2026-12-10 23:59:59'
   timezone: Europe/Rome
   place: Huntington Beach, CA, USA
-  date: June 13-19, 2027
+  date: June 13-18, 2027
   start: 2027-06-13
-  end: 2027-06-19
+  end: 2027-06-18
   sub: [DB]
   rank:
     - source: CORE
@@ -963,9 +938,9 @@
   deadline: '2026-07-10 23:59:59'
   timezone: Europe/Rome
   place: Atlanta, GA, USA
-  date: June 7-11, 2027
+  date: June 7-10, 2027
   start: 2027-06-07
-  end: 2027-06-11
+  end: 2027-06-10
   sub: [PER]
   rank:
     - source: CORE
@@ -987,9 +962,9 @@
   deadline: '2026-10-09 23:59:59'
   timezone: Europe/Rome
   place: Atlanta, GA, USA
-  date: June 7-11, 2027
+  date: June 7-10, 2027
   start: 2027-06-07
-  end: 2027-06-11
+  end: 2027-06-10
   sub: [PER]
   rank:
     - source: CORE
@@ -1011,9 +986,9 @@
   deadline: '2027-01-11 23:59:59'
   timezone: Europe/Rome
   place: Atlanta, GA, USA
-  date: June 7-11, 2027
+  date: June 7-10, 2027
   start: 2027-06-07
-  end: 2027-06-11
+  end: 2027-06-10
   sub: [PER]
   rank:
     - source: CORE
@@ -1027,17 +1002,16 @@
       value: B4
   note: winter submission cycle
 - title: ACM PODC 
-  year: 2026
+  year: 2027
   full_name: ACM Symposium on Principles of Distributed Computing
-  id: podc26
-  link: https://www.podc.org/
-  abstract_deadline: '2026-02-11 23:59:59'
-  deadline: '2026-02-16 23:59:59'
+  id: podc27
+  link: https://www.podc.org/podc2027/
+  deadline: 'TBA'
   timezone: Europe/Rome
-  place: Egham, England
-  date: July 06-10, 2026
-  start: 2026-06-06
-  end: 2026-06-10
+  place: Reykjavik, Iceland
+  date: June 21-25, 2027
+  start: 2027-06-21
+  end: 2027-06-25
   sub: [DS, BC]
   rank:
     - source: CORE
@@ -1179,7 +1153,7 @@
   id: dapps26
   full_name: 8th IEEE International Conference on Decentralized Applications and Infrastructures
   link: https://cisose.fit.ac.jp/dapps/
-  deadline: '2026-03-15 23:59:59'
+  deadline: '2026-04-21 23:59:59'
   timezone: Europe/Rome
   place: Fukuoka, Japan
   date: July 27-30, 2026
@@ -1213,7 +1187,7 @@
   full_name: ACM Special Interest Group on Data Communication
   id: sigcomm27
   link: https://conferences.sigcomm.org/sigcomm/2027/
-  deadline: 'TBA'
+  deadline: '2027-02-02 23:59:59'
   timezone: Europe/Rome
   place: Bangkok, Thailand
   date: August 8-12, 2027
@@ -1300,17 +1274,17 @@
       edition: '2012'
       value: A2
 - title: IC2E
-  year: 2026
-  id: ic2e26
+  year: 2027
+  id: ic2e27
   full_name: IEEE International Conference on Cloud Engineering
-  link: https://conferences.computer.org/IC2E/2026/
-  abstract_deadline: '2026-04-17 23:59:59'
-  deadline: '2026-04-24 23:59:59'
+  link: https://conferences.computer.org/IC2E/2027/
+  abstract_deadline: '2027-04-16 23:59:59'
+  deadline: '2027-04-23 23:59:59'
   timezone: Europe/Rome
-  place: Santa Clara, California, USA
-  date: October 13-16, 2026
-  start: 2026-10-13
-  end: 2026-10-16
+  place: Hannover, Germany
+  date: September 28-October 1, 2027
+  start: 2027-09-28
+  end: 2027-10-01
   sub: [DS, SE]
   rank:
     - source: CORE
@@ -1321,8 +1295,7 @@
   id: cluster26
   full_name: IEEE International Conference on Cluster Computing
   link: https://clustercomp.org/2026/
-  abstract_deadline: '2026-04-23 23:59:59'
-  deadline: '2026-04-30 23:59:59'
+  deadline: '2026-05-07 23:59:59'
   timezone: Europe/Rome
   place: Alexandria, Virginia, USA
   date: September 22-25, 2026
@@ -1416,19 +1389,19 @@
   year: 2026
   id: bcca26
   link: https://bcca-conference.org/2026/
-  deadline: '2026-04-15 23:59:59'
+  deadline: '2026-05-31 23:59:59'
   timezone: Europe/Rome
   place: Barcelona, Spain
-  date: November 2-6, 2026
-  start: 2026-11-02
-  end: 2026-11-06
+  date: November 16-20, 2026
+  start: 2026-11-16
+  end: 2026-11-20
   sub: [BC]
 - title: Blockchain 
   year: 2026
   full_name: IEEE Blockchain Conference
   id: blockchain26
   link: https://ieee-smc-2026.web.app/call-for-papers/blockchain
-  deadline: '2026-06-15 23:59:59'
+  deadline: '2026-08-31 23:59:59'
   timezone: Europe/Rome
   place: Montbéliard, France
   date: November 30-December 4, 2026
@@ -1456,17 +1429,17 @@
       edition: '2012'
       value: B2
 - title: Middleware
-  year: 2026
-  id: middleware26r1
-  full_name: ACM/IFIP International Middleware Conference (Winter Deadlines)
-  link: https://middleware-conf.github.io/2026
-  abstract_deadline: '2025-12-05 23:59:59'
-  deadline: '2025-12-12 23:59:59'
+  year: 2027
+  id: middleware27r1
+  full_name: ACM/IFIP International Middleware Conference
+  link: https://middleware-conf.github.io/2027/
+  abstract_deadline: '2026-11-27 23:59:59'
+  deadline: '2026-12-04 23:59:59'
   timezone: Europe/Rome
-  place: Terragona, Spain
-  date: December 14-18, 2026
-  start: 2026-12-14
-  end: 2026-12-18
+  place: Kyoto, Japan
+  date: December 13-17, 2027
+  start: 2027-12-13
+  end: 2027-12-17
   sub: [DS, BC, ES]
   rank:
     - source: CORE
@@ -1480,17 +1453,17 @@
       value: A2
   note: Winter Submission Cycle
 - title: Middleware
-  year: 2026
-  id: middleware26r2
-  full_name: ACM/IFIP International Middleware Conference (Winter Deadlines)
-  link: https://middleware-conf.github.io/2026
-  abstract_deadline: '2026-05-29 23:59:59'
-  deadline: '2026-06-05 23:59:59'
+  year: 2027
+  id: middleware27r2
+  full_name: ACM/IFIP International Middleware Conference
+  link: https://middleware-conf.github.io/2027/
+  abstract_deadline: '2027-05-28 23:59:59'
+  deadline: '2027-06-04 23:59:59'
   timezone: Europe/Rome
-  place: Terragona, Spain
-  date: December 14-18, 2026
-  start: 2026-12-14
-  end: 2026-12-18
+  place: Kyoto, Japan
+  date: December 13-17, 2027
+  start: 2027-12-13
+  end: 2027-12-17
   sub: [DS, BC, ES]
   rank:
     - source: CORE
@@ -1785,17 +1758,17 @@
       value: A
   note: PVLDB uses rolling monthly submissions (abstract due the 25th, paper due the 1st of the following month, 17:00 Pacific Time) through the final March 2027 round; the deadline shown auto-advances to the next monthly round
 - title: ACM CoNEXT
-  year: 2026
-  id: conext26r1
+  year: 2027
+  id: conext27r1
   full_name: ACM International Conference on emerging Networking EXperiments and Technologies
-  link: https://conferences.sigcomm.org/co-next/2026/
-  abstract_deadline: '2025-12-05 23:59:59'
-  deadline: '2025-12-12 23:59:59'
+  link: https://conferences.sigcomm.org/co-next/2027/
+  abstract_deadline: '2026-11-27 23:59:59'
+  deadline: '2026-12-04 23:59:59'
   timezone: Europe/Rome
-  place: Utrecht, Netherlands
-  date: December 7-10, 2026
-  start: 2026-12-07
-  end: 2026-12-10
+  place: Rio de Janeiro, Brazil
+  date: TBA
+  start: ''
+  end: ''
   sub: [NET]
   rank:
     - source: CORE
@@ -1806,17 +1779,17 @@
       value: B
   note: December round
 - title: ACM CoNEXT
-  year: 2026
-  id: conext26r2
+  year: 2027
+  id: conext27r2
   full_name: ACM International Conference on emerging Networking EXperiments and Technologies
-  link: https://conferences.sigcomm.org/co-next/2026/
-  abstract_deadline: '2026-05-29 23:59:59'
-  deadline: '2026-06-05 23:59:59'
+  link: https://conferences.sigcomm.org/co-next/2027/
+  abstract_deadline: '2027-05-28 23:59:59'
+  deadline: '2027-06-04 23:59:59'
   timezone: Europe/Rome
-  place: Utrecht, Netherlands
-  date: December 7-10, 2026
-  start: 2026-12-07
-  end: 2026-12-10
+  place: Rio de Janeiro, Brazil
+  date: TBA
+  start: ''
+  end: ''
   sub: [NET]
   rank:
     - source: CORE
@@ -1915,6 +1888,25 @@
   start: 2027-01-24
   end: 2027-01-27
   sub: [DB]
+  rank:
+    - source: CORE
+      edition: ICORE2026
+      value: A
+    - source: CCF
+      edition: '2026'
+      value: B
+- title: ESORICS
+  year: 2027
+  id: esorics27
+  full_name: European Symposium on Research in Computer Security (ESORICS)
+  link: https://www.esorics2027.org
+  deadline: 'TBA'
+  timezone: Europe/Rome
+  place: Vienna, Austria
+  date: September 13-17, 2027
+  start: 2027-09-13
+  end: 2027-09-17
+  sub: [CS]
   rank:
     - source: CORE
       edition: ICORE2026
