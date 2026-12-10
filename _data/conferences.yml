@@ -406,17 +406,17 @@
       edition: '2012'
       value: A1
 - title: ACM/IEEE ICSE
-  year: 2027
+  year: 2028
   full_name: ACM/IEEE International Conference on Software Engineering
-  id: icse27
-  link: https://conf.researchr.org/home/icse-2027
-  abstract_deadline: '2026-06-23 23:59:59'
-  deadline: '2026-06-30 23:59:59'
+  id: icse28
+  link: https://conf.researchr.org/home/icse-2028
+  abstract_deadline: '2027-06-24 23:59:59'
+  deadline: '2027-07-01 23:59:59'
   timezone: Europe/Rome
-  place: Dublin, Ireland
-  date: April 25-May 1, 2027
-  start: 2027-04-25
-  end: 2027-05-01
+  place: Waikoloa, Hawaii, USA
+  date: April 29-May 7, 2028
+  start: 2028-04-29
+  end: 2028-05-07
   sub: [SE]
   rank:
     - source: CORE
@@ -740,17 +740,17 @@
       edition: '2012'
       value: A1
 - title: HPDC
-  year: 2026
+  year: 2027
   full_name: ACM International Symposium on High-Performance Parallel and Distributed Computing (HPDC)
-  id: hpdc26
-  link: https://hpdc.sci.utah.edu/2026/
-  abstract_deadline: '2026-01-29 23:59:59'
-  deadline: '2026-02-05 23:59:59'
+  id: hpdc27
+  link: https://hpdc.sci.utah.edu/2027/
+  abstract_deadline: '2027-01-11 23:59:59'
+  deadline: '2027-01-18 23:59:59'
   timezone: Europe/Rome
-  place: Cleveland, OH, USA
-  date: July 13-16, 2026
-  start: 2026-07-13
-  end: 2026-07-16
+  place: Atlanta, GA, USA
+  date: June 7-10, 2027
+  start: 2027-06-07
+  end: 2027-06-10
   sub: [DS, PER]
   rank:
     - source: CORE
@@ -786,17 +786,17 @@
       edition: '2012'
       value: A2
 - title: SIGMOD/PODS
-  year: 2027
+  year: 2028
   full_name: ACM SIGMOD/PODS International Conference on Management of Data
-  id: sigmod27r1
-  link: https://2027.sigmod.org
-  abstract_deadline: '2026-01-10 23:59:59'
-  deadline: '2026-01-17 23:59:59'
+  id: sigmod28r1
+  link: https://2028.sigmod.org
+  abstract_deadline: '2027-01-10 23:59:59'
+  deadline: '2027-01-17 23:59:59'
   timezone: Europe/Rome
-  place: Huntington Beach, CA, USA
-  date: June 13-18, 2027
-  start: 2027-06-13
-  end: 2027-06-18
+  place: Seoul, South Korea
+  date: June 17-23, 2028
+  start: 2028-06-17
+  end: 2028-06-23
   sub: [DB]
   rank:
     - source: CORE
@@ -810,17 +810,17 @@
       value: A1
   note: SIGMOD Research Round 1
 - title: SIGMOD/PODS
-  year: 2027
+  year: 2028
   full_name: ACM SIGMOD/PODS International Conference on Management of Data
-  id: sigmod27r2
-  link: https://2027.sigmod.org
-  abstract_deadline: '2026-04-10 23:59:59'
-  deadline: '2026-04-17 23:59:59'
+  id: sigmod28r2
+  link: https://2028.sigmod.org
+  abstract_deadline: '2027-04-10 23:59:59'
+  deadline: '2027-04-17 23:59:59'
   timezone: Europe/Rome
-  place: Huntington Beach, CA, USA
-  date: June 13-18, 2027
-  start: 2027-06-13
-  end: 2027-06-18
+  place: Seoul, South Korea
+  date: June 17-23, 2028
+  start: 2028-06-17
+  end: 2028-06-23
   sub: [DB]
   rank:
     - source: CORE
@@ -834,17 +834,17 @@
       value: A1
   note: SIGMOD Research Round 2
 - title: SIGMOD/PODS
-  year: 2027
+  year: 2028
   full_name: ACM SIGMOD/PODS International Conference on Management of Data
-  id: sigmod27r3
-  link: https://2027.sigmod.org
-  abstract_deadline: '2026-07-10 23:59:59'
-  deadline: '2026-07-17 23:59:59'
+  id: sigmod28r3
+  link: https://2028.sigmod.org
+  abstract_deadline: '2027-07-10 23:59:59'
+  deadline: '2027-07-17 23:59:59'
   timezone: Europe/Rome
-  place: Huntington Beach, CA, USA
-  date: June 13-18, 2027
-  start: 2027-06-13
-  end: 2027-06-18
+  place: Seoul, South Korea
+  date: June 17-23, 2028
+  start: 2028-06-17
+  end: 2028-06-23
   sub: [DB]
   rank:
     - source: CORE
@@ -858,17 +858,17 @@
       value: A1
   note: SIGMOD Research Round 3
 - title: SIGMOD/PODS
-  year: 2027
+  year: 2028
   full_name: ACM SIGMOD/PODS International Conference on Management of Data
-  id: sigmod27r4
-  link: https://2027.sigmod.org
-  abstract_deadline: '2026-10-10 23:59:59'
-  deadline: '2026-10-17 23:59:59'
+  id: sigmod28r4
+  link: https://2028.sigmod.org
+  abstract_deadline: '2027-10-10 23:59:59'
+  deadline: '2027-10-17 23:59:59'
   timezone: Europe/Rome
-  place: Huntington Beach, CA, USA
-  date: June 13-18, 2027
-  start: 2027-06-13
-  end: 2027-06-18
+  place: Seoul, South Korea
+  date: June 17-23, 2028
+  start: 2028-06-17
+  end: 2028-06-23
   sub: [DB]
   rank:
     - source: CORE
@@ -1064,16 +1064,16 @@
       edition: '2012'
       value: B2
 - title: ATC
-  year: 2026
+  year: 2027
   full_name: ACM SIGOPS Annual Technical Conference (ATC 2026)
-  id: atc26
-  link: https://atc.sigops.org/2026/
-  deadline: '2026-06-10 23:59:59'
+  id: atc27
+  link: https://atc.sigops.org/2027/
+  deadline: '2027-01-19 23:59:59'
   timezone: Europe/Rome
-  place: Sha Tin, Hong Kong
-  date: November 15-18, 2026
-  start: 2026-11-15
-  end: 2026-11-18
+  place: Rennes, France
+  date: June 28-July 1, 2027
+  start: 2027-06-28
+  end: 2027-07-01
   sub: [DS, SE, PER]
   rank:
     - source: CORE
@@ -1291,16 +1291,16 @@
       edition: ICORE2026
       value: B
 - title: CLUSTER
-  year: 2026
-  id: cluster26
+  year: 2027
+  id: cluster27
   full_name: IEEE International Conference on Cluster Computing
-  link: https://clustercomp.org/2026/
-  deadline: '2026-05-07 23:59:59'
+  link: https://clustercomp.org/2027/
+  deadline: 'TBA'
   timezone: Europe/Rome
-  place: Alexandria, Virginia, USA
-  date: September 22-25, 2026
-  start: 2026-09-22
-  end: 2026-09-25
+  place: Rennes, France
+  date: September 21-24, 2027
+  start: 2027-09-21
+  end: 2027-09-24
   sub: [DS, SE, PER]
   rank:
     - source: CORE
@@ -1313,17 +1313,16 @@
       edition: '2012'
       value: A2
 - title: ACM MobiCom
-  year: 2026
+  year: 2027
   full_name: ACM Annual International Conference on Mobile Computing and Networking 
-  id: mobicom26r2
-  link: https://www.sigmobile.org/mobicom/2026/
-  abstract_deadline: '2026-03-06 23:59:59'
-  deadline: '2026-03-13 23:59:59'
+  id: mobicom27r2
+  link: https://www.sigmobile.org/mobicom/2027/
+  deadline: 'TBA'
   timezone: Europe/Rome
-  place: Austin, Texas, USA
-  date: October 26-30, 2026
-  start: 2026-10-26
-  end: 2026-10-30
+  place: Athens, Greece
+  date: October 18-22, 2027
+  start: 2027-10-18
+  end: 2027-10-22
   sub: [DS]
   rank:
     - source: CORE
@@ -1337,17 +1336,16 @@
       value: A1
   note: winter review cycle
 - title: CCS
-  full_name: ACM Conference on Computer and Communications Security (1st Rev. Cycle)
-  year: 2026
-  id: ccs26r1
-  link: https://www.sigsac.org/ccs/CCS2026
-  abstract_deadline: '2026-01-07 23:59:59'
-  deadline: '2026-01-14 23:59:59'
+  full_name: ACM Conference on Computer and Communications Security
+  year: 2027
+  id: ccs27
+  link: https://www.sigsac.org/ccs/CCS2027/
+  deadline: 'TBA'
   timezone: Europe/Rome
-  place: The Hague, The Netherlands 
-  date: November 15-19, 2026
-  start: 2026-11-15
-  end: 2026-11-19
+  place: Atlanta, USA
+  date: October 11-15, 2027
+  start: 2027-10-11
+  end: 2027-10-15
   sub: [BC]
   rank:
     - source: CORE
@@ -1359,31 +1357,6 @@
     - source: Qualis
       edition: '2012'
       value: A1
-  note: First Review Cycle
-- title: CCS
-  full_name: ACM Conference on Computer and Communications Security (2nd Rev. Cycle)
-  year: 2026
-  id: ccs26r2
-  link: https://www.sigsac.org/ccs/CCS2026
-  abstract_deadline: '2026-04-22 23:59:59'
-  deadline: '2026-04-29 23:59:59'
-  timezone: Europe/Rome
-  place: The Hague, The Netherlands 
-  date: November 15-19, 2026
-  start: 2026-11-15
-  end: 2026-11-19
-  sub: [BC]
-  rank:
-    - source: CORE
-      edition: ICORE2026
-      value: A*
-    - source: CCF
-      edition: '2026'
-      value: A
-    - source: Qualis
-      edition: '2012'
-      value: A1
-  note: Second Review Cycle
 - title: BCCA
   full_name: 8th International Conference on Blockchain Computing and Applications (BCCA 2026)
   year: 2026
@@ -1800,16 +1773,17 @@
       value: B
   note: June round
 - title: ASE
-  year: 2026
-  id: ase26
+  year: 2027
+  id: ase27
   full_name: IEEE/ACM International Conference on Automated Software Engineering
-  link: https://conf.researchr.org/home/ase-2026
-  deadline: '2026-03-26 23:59:59'
+  link: https://conf.researchr.org/home/ase-2027
+  abstract_deadline: '2027-03-04 23:59:59'
+  deadline: '2027-03-10 23:59:59'
   timezone: Europe/Rome
-  place: Munich, Germany
-  date: October 12-16, 2026
-  start: 2026-10-12
-  end: 2026-10-16
+  place: El Paso, Texas, USA
+  date: October 24-28, 2027
+  start: 2027-10-24
+  end: 2027-10-28
   sub: [SE]
   rank:
     - source: CORE
@@ -1897,10 +1871,10 @@
       value: B
 - title: ESORICS
   year: 2027
-  id: esorics27
+  id: esorics27r1
   full_name: European Symposium on Research in Computer Security (ESORICS)
   link: https://www.esorics2027.org
-  deadline: 'TBA'
+  deadline: '2027-01-08 23:59:59'
   timezone: Europe/Rome
   place: Vienna, Austria
   date: September 13-17, 2027
@@ -1914,4 +1888,25 @@
     - source: CCF
       edition: '2026'
       value: B
+  note: Winter Cycle
+- title: ESORICS
+  year: 2027
+  id: esorics27r2
+  full_name: European Symposium on Research in Computer Security (ESORICS)
+  link: https://www.esorics2027.org
+  deadline: '2027-04-20 23:59:59'
+  timezone: Europe/Rome
+  place: Vienna, Austria
+  date: September 13-17, 2027
+  start: 2027-09-13
+  end: 2027-09-17
+  sub: [CS]
+  rank:
+    - source: CORE
+      edition: ICORE2026
+      value: A
+    - source: CCF
+      edition: '2026'
+      value: B
+  note: Spring Cycle
 
