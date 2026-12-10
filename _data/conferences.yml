@@ -527,8 +527,8 @@
   full_name: IEEE/ACM International Symposium on Cluster, Cloud, and Internet Computing (CCGrid)
   id: ccgrid27
   link: https://hpcclab.org/ccgrid27/
-  abstract_deadline: '2026-11-24 23:59:59'
-  deadline: '2026-12-01 23:59:59'
+  abstract_deadline: '2026-12-01 23:59:59'
+  deadline: '2026-12-08 23:59:59'
   timezone: Europe/Rome
   place: Dallas-Fort Worth, TX, USA
   date: May 24-27, 2027
@@ -550,8 +550,8 @@
   full_name: ACM/SPEC International Conference on Performance Engineering
   id: icpe27
   link: https://icpe2027.spec.org/
-  abstract_deadline: '2026-11-09 23:59:59'
-  deadline: '2026-11-16 23:59:59'
+  abstract_deadline: '2026-11-16 23:59:59'
+  deadline: '2026-11-23 23:59:59'
   timezone: Europe/Rome
   place: Gothenburg, Sweden
   date: May 24-28, 2027
@@ -636,7 +636,7 @@
   full_name: IEEE International Conference on Blockchain and Cryptocurrency
   id: icbc27
   link: https://icbc2027.ieee-icbc.org/
-  deadline: '2026-12-03 23:59:59'
+  deadline: '2026-12-14 23:59:59'
   timezone: Europe/Rome
   place: Toronto, Canada
   date: May 31-June 4, 2027
@@ -771,9 +771,9 @@
   deadline: '2026-12-07 23:59:59'
   timezone: Europe/Rome
   place: Atlanta, Georgia, USA
-  date: TBA
-  start: ''
-  end: ''
+  date: June 5-8, 2027
+  start: 2027-06-05
+  end: 2027-06-08
   sub: [DS]
   rank:
     - source: CORE
@@ -1006,7 +1006,8 @@
   full_name: ACM Symposium on Principles of Distributed Computing
   id: podc27
   link: https://www.podc.org/podc2027/
-  deadline: 'TBA'
+  abstract_deadline: '2027-02-02 23:59:59'
+  deadline: '2027-02-08 23:59:59'
   timezone: Europe/Rome
   place: Reykjavik, Iceland
   date: June 21-25, 2027
@@ -1165,7 +1166,8 @@
   full_name: 47th IEEE International Conference on Distributed Computing Systems
   id: icdcs27
   link: https://icdcs2027.icdcs.org/
-  deadline: 'TBA'
+  abstract_deadline: '2027-01-06 23:59:59'
+  deadline: '2027-01-13 23:59:59'
   timezone: Europe/Rome
   place: Melbourne, Australia
   date: July 5-8, 2027
@@ -1233,7 +1235,8 @@
   id: kdd27r2
   full_name: ACM SIGKDD Conference on Knowledge Discovery and Data Mining
   link: https://kdd2027.kdd.org/
-  deadline: 'TBA'
+  abstract_deadline: '2027-01-18 23:59:59'
+  deadline: '2027-01-25 23:59:59'
   timezone: Europe/Rome
   place: San Jose, CA, USA
   date: August 1-5, 2027
@@ -1250,7 +1253,7 @@
     - source: Qualis
       edition: '2012'
       value: A1
-  note: February submission cycle
+  note: January submission cycle
 - title: Euro-Par
   year: 2027
   full_name: International European Conference on Parallel and Distributed Computing
@@ -1546,7 +1549,7 @@
   id: focs26
   full_name: IEEE Symposium on Foundations of Computer Science (FOCS)
   link: https://focs.computer.org/2026/
-  deadline: '2026-04-01 23:59:59'
+  deadline: '2026-04-01 23:00:00'
   timezone: Europe/Rome
   place: New York City, USA
   date: November 8-11, 2026
@@ -1651,7 +1654,7 @@
   year: 2026
   id: aft26
   full_name: Advances in Financial Technologies
-  link: https://aftconf.github.io/aft26
+  link: https://aft.ifca.ai/aft26
   abstract_deadline: '2026-05-20 23:59:59'
   deadline: '2026-05-27 23:59:59'
   timezone: Europe/Rome
