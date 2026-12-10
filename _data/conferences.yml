@@ -1066,7 +1066,7 @@
       value: B2
 - title: ATC
   year: 2027
-  full_name: ACM SIGOPS Annual Technical Conference (ATC 2026)
+  full_name: ACM SIGOPS Annual Technical Conference (ATC)
   id: atc27
   link: https://atc.sigops.org/2027/
   deadline: '2027-01-19 23:59:59'
