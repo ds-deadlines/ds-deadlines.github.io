@@ -226,16 +226,16 @@
       edition: '2012'
       value: B2
 - title: USENIX FAST 
-  year: 2027
+  year: 2028
   full_name: USENIX Conference on File and Storage Technologies
-  id: fast27s
-  link: https://www.usenix.org/conference/fast27
-  deadline: '2026-03-17 23:59:59'
+  id: fast28s
+  link: https://www.usenix.org/conference/fast28
+  deadline: '2027-03-16 23:59:59'
   timezone: Europe/Rome
-  place: Renton, WA, USA
-  date: February 23-25, 2027
-  start: 2027-02-23
-  end: 2027-02-25
+  place: Seattle, WA, USA
+  date: February 28-March 1, 2028
+  start: 2028-02-28
+  end: 2028-03-01
   sub: [DS, SE, PER]
   rank:
     - source: CORE
@@ -249,16 +249,16 @@
       value: A1
   note: spring deadline
 - title: USENIX FAST 
-  year: 2027
+  year: 2028
   full_name: USENIX Conference on File and Storage Technologies
-  id: fast27f
-  link: https://www.usenix.org/conference/fast27
-  deadline: '2026-09-15 23:59:59'
+  id: fast28f
+  link: https://www.usenix.org/conference/fast28
+  deadline: '2027-09-07 23:59:59'
   timezone: Europe/Rome
-  place: Renton, WA, USA
-  date: February 23-25, 2027
-  start: 2027-02-23
-  end: 2027-02-25
+  place: Seattle, WA, USA
+  date: February 28-March 1, 2028
+  start: 2028-02-28
+  end: 2028-03-01
   sub: [DS, SE, PER]
   rank:
     - source: CORE
